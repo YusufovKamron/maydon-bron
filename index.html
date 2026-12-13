@@ -1,0 +1,166 @@
+<!doctype html><html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head><body style="margin:0"><title>Maydon bron</title>
+<meta name="claude:search" content="Futbol maydonini bron qilish prototipi (P-01), yangi yil bezakli. Maydon, sana va vaqt tanlanadi; band vaqt rad etiladi, bo'sh vaqt qabul qilinadi, to'lov turi tanlanib chek chiqadi.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light;--bg:#eaf2fc;--card:#fff;--fg:#10233f;--mut:#5b6b85;--line:#d5e0f0;--acc:#1d55c4;--night:#0b2154;--gold:#ffd45c;--bad:#b42318;--ok:#067647}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:500 15px/1.5 Manrope,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:520px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header{background:linear-gradient(160deg,var(--night),var(--acc));color:#fff;position:relative;overflow:hidden}
+.garland{display:block;width:100%;height:30px}
+.garland circle{animation:blink 2s ease-in-out infinite}.garland circle:nth-of-type(2n){animation-delay:1s}
+@keyframes blink{50%{opacity:.45}}
+header .wrap{display:flex;align-items:center;gap:10px;padding-block:4px 20px;position:relative}
+header b{font-size:1.3rem;font-weight:800;letter-spacing:-.02em;display:block;line-height:1.2}
+header small{color:var(--gold);font-weight:700}
+header .ball{width:34px;height:34px;flex:none}
+header .tree{margin-left:auto;width:44px;height:52px;flex:none}
+.flake{position:absolute;top:-12px;width:10px;height:10px;opacity:.6;animation:fall linear infinite;pointer-events:none}
+@keyframes fall{to{transform:translateY(150px) rotate(180deg)}}
+@media (prefers-reduced-motion:reduce){.flake,.garland circle{animation:none}.flake{display:none}}
+main{padding-block:18px 32px}
+h2{display:flex;align-items:center;gap:8px;font-size:1.15rem;font-weight:800;letter-spacing:-.01em;margin:0 0 12px}
+.i{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vertical-align:-3px}
+.mut{color:var(--mut);font-size:.85rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:12px;box-shadow:0 2px 10px rgb(16 35 63/.06)}
+.list{padding:0}
+.item{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 16px;border-top:1px solid var(--line)}
+.item:first-child{border-top:0}.item b{font-weight:800}
+.price{font-weight:700;font-size:.85rem;color:var(--acc);margin-top:2px}
+button{display:inline-flex;align-items:center;justify-content:center;gap:7px;font:inherit;font-size:.9rem;font-weight:700;cursor:pointer;border-radius:10px;border:1px solid var(--acc);background:var(--acc);color:#fff;padding:9px 14px}
+button.alt{background:var(--card);color:var(--fg);border-color:var(--line)}
+button:hover{filter:brightness(.95)}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.full{width:100%;margin-top:10px;padding:11px}
+label{display:flex;align-items:center;gap:6px;font-size:.85rem;font-weight:700;margin:14px 0 5px}
+input,select{width:100%;font:inherit;height:42px;padding:0 11px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--fg)}
+.hours{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.hours button{background:var(--card);color:var(--fg);border-color:var(--line);padding:7px 0;font-weight:500;font-variant-numeric:tabular-nums}
+.hours button.busy{background:var(--bg);color:var(--mut);text-decoration:line-through}
+.hours button[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:#fff}
+.title{display:flex;align-items:center;gap:8px;font-weight:800;font-size:1.1rem;margin:0 0 6px}
+.ok .title{color:var(--ok)}.no .title{color:var(--bad)}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.pay{display:grid;gap:8px;margin-top:12px}
+.err{color:var(--bad);font-size:.85rem;margin:10px 0 0}
+.chek{border-top:6px solid var(--acc)}
+.chek .no-{text-align:center;border-bottom:2px dashed var(--line);padding-bottom:12px}
+.chek .no- strong{display:block;font-size:1.6rem;font-weight:800;letter-spacing:.04em;font-variant-numeric:tabular-nums}
+dl{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;margin:14px 0}
+dt{color:var(--mut)}dd{margin:0;text-align:right;font-weight:700;min-width:0;overflow-wrap:anywhere}
+.chek p{border-top:2px dashed var(--line);padding-top:12px;margin:0;text-align:center}
+.contact{margin-top:20px;font-size:.88rem}.contact div{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:8px}
+.contact span{display:flex;align-items:center;gap:7px}
+.contact a{color:var(--acc);user-select:all;font-weight:700}
+footer{margin-top:18px;text-align:center;color:var(--mut);font-size:.8rem}
+</style>
+<svg style="display:none"><symbol id="i-flake" viewBox="0 0 24 24"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M9 3l3 3 3-3M9 21l3-3 3 3"/></symbol></svg>
+<header id="hd">
+<svg class="garland" viewBox="0 0 520 30" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><path d="M0 4Q65 30 130 4T260 4T390 4T520 4" fill="none" stroke="#8fb3f5" stroke-width="1.5"/>
+<circle cx="33" cy="17" r="5" fill="#ffd45c"/><circle cx="66" cy="21" r="5" fill="#ff6b6b"/><circle cx="99" cy="16" r="5" fill="#5ee0a0"/><circle cx="163" cy="17" r="5" fill="#7fd4ff"/><circle cx="196" cy="21" r="5" fill="#ffd45c"/><circle cx="229" cy="16" r="5" fill="#ff6b6b"/><circle cx="293" cy="17" r="5" fill="#5ee0a0"/><circle cx="326" cy="21" r="5" fill="#7fd4ff"/><circle cx="359" cy="16" r="5" fill="#ffd45c"/><circle cx="423" cy="17" r="5" fill="#ff6b6b"/><circle cx="456" cy="21" r="5" fill="#5ee0a0"/><circle cx="489" cy="16" r="5" fill="#7fd4ff"/></svg>
+<div class="wrap">
+<svg class="ball" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#fff"/><path d="M12 7l4.5 3.3-1.7 5.3H9.2l-1.7-5.3z" fill="#0b2154"/><path d="M12 7V1.5M16.5 10.3l5-1.8M14.8 15.6l3.2 4.4M9.2 15.6L6 20M7.5 10.3l-5-1.8" stroke="#0b2154" stroke-width="1.2"/></svg>
+<div><b>Maydon bron</b><small>Yangi yil muborak, 2027!</small></div>
+<svg class="tree" viewBox="0 0 44 52" aria-hidden="true"><path d="M22 8L32 22H27L36 33H30L40 45H4L14 33H8L17 22H12Z" fill="#2fae74"/><rect x="19" y="45" width="6" height="6" fill="#8a5a34"/><path d="M22 0l2 5 5 .4-4 3.200 1.400 5-4.400-2.800-4.400 2.800 1.400-5-4-3.200 5-.4z" fill="#ffd45c"/><circle cx="18" cy="28" r="2" fill="#ff6b6b"/><circle cx="27" cy="39" r="2" fill="#ffd45c"/><circle cx="14" cy="40" r="2" fill="#7fd4ff"/></svg>
+</div></header>
+<main class="wrap">
+<div id="view"></div>
+<div class="card contact"><b>Aloqa</b>
+<div><span><svg class="i" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.500 1.500a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>Telefon</span><a href="tel:+998913211231">+998 91 321 12 31</a></div>
+<div><span><svg class="i" viewBox="0 0 24 24"><path d="M21 4L3 11l6 2 2 6 3-4 5 4zM9 13l9-7"/></svg>Telegram</span><a href="https://t.me/maydon_bron" target="_blank" rel="noopener">@maydon_bron</a></div></div>
+<footer>Namunaviy ma'lumotlar bilan ishlaydi</footer>
+</main>
+<script>
+const P={pin:"M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11zM12 12a2 2 0 1 0 0-4 2 2 0 0 0 0 4z",cal:"M4 5h16v16H4zM4 10h16M8 3v4M16 3v4",clock:"M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7v5l3 2",user:"M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21a8 8 0 0 1 16 0",phone:"M7 2h10v20H7zM11 18h2",ok:"M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM8 12l3 3 5-6",x:"M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM9 9l6 6M15 9l-6 6",card:"M3 6h18v12H3zM3 10h18M7 15h4",cash:"M3 7h18v10H3zM12 14a2 2 0 1 0 0-4 2 2 0 0 0 0 4z",receipt:"M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6",back:"M15 5l-7 7 7 7",home:"M3 11l9-8 9 8M5 10v11h14V10",down:"M12 4v11M7 11l5 5 5-5M5 20h14"};
+const ic=n=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="${P[n]}"/></svg>`;
+const F=[{id:1,n:"1-maydon",d:"Yopiq, sun'iy qoplama, 5×5",p:150000},{id:2,n:"2-maydon",d:"Ochiq, sun'iy qoplama, 7×7",p:200000},{id:3,n:"3-maydon",d:"Ochiq, tabiiy o't, 11×11",p:350000}];
+const hh=h=>String(h).padStart(2,"0")+":00";
+const iso=d=>new Date(d-d.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+const day=n=>{const d=new Date();d.setDate(d.getDate()+n);return iso(d)};
+const SEED={1:[[18,19],[20,21]],2:[[17,19]],3:[[10,12]]};
+let cheks=[];try{const v=JSON.parse(localStorage.getItem("cheks"));if(Array.isArray(v))cheks=v}catch(e){}
+const added=cheks.map(c=>({f:c.f,date:c.date,s:c.s,e:c.e}));
+const busy=(f,date)=>SEED[f].concat(added.filter(b=>b.f===f&&b.date===date).map(b=>[b.s,b.e]));
+/* biznes qoidasi: oraliqlar kesishsa rad */
+const conflict=(f,date,s,e)=>busy(f,date).find(([a,b])=>s<b&&e>a);
+const form={f:1,date:day(1),s:null,dur:1,name:"",tel:"+998 "};
+const view=document.getElementById("view");
+const $=id=>document.getElementById(id);
+const money=n=>Number(n).toLocaleString("ru-RU")+" so'm";
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const show=h=>{view.innerHTML=h;window.scrollTo(0,0)};
+for(let i=0;i<12;i++){const x=document.createElementNS("http://www.w3.org/2000/svg","svg");x.setAttribute("class","flake i");x.setAttribute("viewBox","0 0 24 24");x.innerHTML='<use href="#i-flake"/>';x.style.cssText=`left:${(i*8.7+3)%97}%;animation-duration:${5+i%4}s;animation-delay:-${i*.9}s`;$("hd").appendChild(x)}
+function list(){
+show(`<h2>${ic("pin")}Maydonlar</h2><div class="card list">`+F.map(f=>`<div class="item"><div><b>${f.n}</b><div class="mut">${f.d}</div><div class="price">${money(f.p)} / soat</div></div><button data-f="${f.id}">Tanlash</button></div>`).join("")+"</div>"+(cheks.length?`<button class="alt full" id="mine">${ic("receipt")}Cheklarim (${cheks.length})</button>`:""));
+view.querySelectorAll("[data-f]").forEach(b=>b.onclick=()=>{form.f=+b.dataset.f;booking()});
+if(cheks.length)$("mine").onclick=mine}
+function booking(){const f=F[form.f-1];
+show(`<form class="card" id="fm" novalidate><h2>${ic("cal")}${f.n} · bron qilish</h2>
+<label for="date">${ic("cal")}Sana</label><input type="date" id="date" value="${form.date}" min="${day(0)}">
+<label for="dur">${ic("clock")}Davomiyligi</label><select id="dur"><option value="1">1 soat</option><option value="2">2 soat</option></select>
+<label>${ic("clock")}Boshlanish vaqti</label><div class="hours" id="hours"></div>
+<div class="mut" style="margin-top:8px">Chizilgan vaqtlar band.</div>
+<label for="name">${ic("user")}Ism</label><input id="name" value="${esc(form.name)}" autocomplete="name">
+<label for="tel">${ic("phone")}Telefon raqam</label><input id="tel" type="tel" inputmode="tel" autocomplete="tel" value="${esc(form.tel)}">
+<p class="err" id="err" hidden></p>
+<button class="full">${ic("ok")}Bron qilish</button><button type="button" class="alt full" id="back">${ic("back")}Orqaga</button></form>`);
+$("dur").value=form.dur;
+const paint=()=>{const bz=busy(form.f,$("date").value);
+$("hours").innerHTML=Array.from({length:15},(_,i)=>i+8).map(h=>{const x=bz.some(([a,b])=>h>=a&&h<b);return `<button type="button" data-t="${h}" class="${x?"busy":""}" aria-pressed="${h===form.s}" aria-label="${hh(h)} ${x?"band":"bo'sh"}">${hh(h)}</button>`}).join("");
+$("hours").querySelectorAll("button").forEach(b=>b.onclick=()=>{form.s=+b.dataset.t;paint()})};
+$("tel").oninput=()=>{const v=$("tel").value;let d=v.replace("+998","").replace(/\D/g,"");if("+998".startsWith(v.trim()))d="";while(d.length>9&&d.startsWith("998"))d=d.slice(3);$("tel").value="+998 "+d.slice(0,9)};
+$("tel").onfocus=()=>setTimeout(()=>{const t=$("tel");if(t)t.setSelectionRange(t.value.length,t.value.length)});
+const keep=()=>Object.assign(form,{date:$("date").value,dur:+$("dur").value,name:$("name").value.trim(),tel:$("tel").value.trim()});
+paint();$("date").onchange=paint;$("back").onclick=()=>{keep();list()};
+$("fm").onsubmit=ev=>{ev.preventDefault();keep();
+let m="";if(!form.date||form.date<day(0))m="Sanani tekshiring";else if(form.s===null)m="Vaqtni tanlang";else if(!form.name)m="Ismni kiriting";else if(form.tel.replace(/\D/g,"").length!==12)m="Telefon raqam to'liq emas";
+if(m){$("err").textContent=m;$("err").hidden=false;return}
+result()}}
+function result(){const f=F[form.f-1],{date,s,dur}=form,e=s+dur,c=conflict(form.f,date,s,e);
+if(!c){added.push({f:form.f,date,s,e});pay({f:form.f,date,s,e,name:form.name,tel:form.tel,total:f.p*dur});return}
+const free=[];for(let h=8;h+dur<=23;h++)if(!conflict(form.f,date,h,h+dur))free.push(h);
+free.sort((a,b)=>Math.abs(a-s)-Math.abs(b-s)||a-b);
+show(`<div class="card no" role="alert"><p class="title">${ic("x")}Bu vaqt band</p><div>${f.n} ${date} kuni ${hh(c[0])}–${hh(c[1])} oralig'ida band qilingan.</div>
+<div class="mut" style="margin-top:14px">${free.length?"Bo'sh vaqtlardan birini tanlang:":"Boshqa sana yoki maydonni tanlang."}</div><div class="acts">${free.slice(0,3).map(h=>`<button class="alt" data-h="${h}">${hh(h)}–${hh(h+dur)}</button>`).join("")}</div></div>
+<button class="full" id="a">${ic("clock")}Vaqtni o'zgartirish</button><button class="alt full" id="b">${ic("pin")}Boshqa maydon</button>`);
+view.querySelectorAll("[data-h]").forEach(b=>b.onclick=()=>{form.s=+b.dataset.h;booking()});
+$("a").onclick=booking;$("b").onclick=list}
+function pay(o){
+show(`<div class="card ok" role="status"><p class="title">${ic("ok")}Vaqt band qilindi</p><div>${F[o.f-1].n}, ${o.date}, ${hh(o.s)}–${hh(o.e)}</div>
+<div class="mut">Jami: ${money(o.total)}. To'lov turini tanlang.</div>
+<div class="pay"><button id="card">${ic("card")}Karta orqali</button><button class="alt" id="cash">${ic("cash")}Borganda naqd</button></div></div>`);
+$("card").onclick=()=>cardPay(o);$("cash").onclick=()=>done(o,"Borganda naqd")}
+function cardPay(o){
+show(`<div class="card"><h2>${ic("card")}Karta orqali to'lov</h2><p class="mut">Sinov rejimi. Pul yechilmaydi, haqiqiy karta kiritilmaydi.</p>
+<label for="cn">Karta raqami</label><input id="cn" value="8600 0000 0000 0000" readonly>
+<label for="cx">Amal qilish muddati</label><input id="cx" value="00/00" readonly>
+<button class="full" id="pok">${money(o.total)} to'lash</button><button class="alt full" id="bk">${ic("back")}Orqaga</button></div>`);
+$("pok").onclick=()=>done(o,"Karta (sinov)");$("bk").onclick=()=>pay(o)}
+function done(o,method){
+const c={...o,method,no:"MB-"+String(Math.floor(1000+Math.random()*9000))};
+cheks.push(c);try{localStorage.setItem("cheks",JSON.stringify(cheks))}catch(e){}
+chek(c,true)}
+const rows=c=>[["Maydon",F[c.f-1].n],["Sana",c.date],["Vaqt",hh(c.s)+"–"+hh(c.e)],["Ism",c.name],["Telefon",c.tel],["To'lov",c.method],["Jami",money(c.total)]];
+function chek(c,fresh){
+const top=window.self===window.top;
+show(`${fresh?`<div class="card ok" role="status"><p class="title" style="margin:0">${ic("ok")}Bron tasdiqlandi</p></div>`:""}
+<div class="card chek"><div class="no-"><span class="mut">${ic("receipt")} Bron cheki</span><strong>${esc(c.no)}</strong></div>
+<dl>${rows(c).map(([k,v])=>`<dt>${k}</dt><dd>${esc(v)}</dd>`).join("")}</dl>
+<p class="mut">Maydonga borganda shu chekni ko'rsating.${top?"":" Saqlash uchun skrinshot qiling."}</p></div>
+${top?`<button class="full" id="dl">${ic("down")}Chekni yuklab olish</button>`:""}<button class="${top?"alt ":""}full" id="a">${ic("home")}Bosh sahifa</button>`);
+if(top)$("dl").onclick=()=>save(c);
+$("a").onclick=()=>{form.s=null;list()}}
+function save(c){const cv=document.createElement("canvas");cv.width=720;cv.height=820;const g=cv.getContext("2d");
+g.fillStyle="#fff";g.fillRect(0,0,720,820);g.fillStyle="#0b2154";g.fillRect(0,0,720,130);
+g.fillStyle="#fff";g.textAlign="center";g.font="bold 38px sans-serif";g.fillText("Maydon bron",360,62);g.fillStyle="#ffd45c";g.font="24px sans-serif";g.fillText("Yangi yil muborak, 2027!",360,104);
+g.fillStyle="#10233f";g.font="bold 60px sans-serif";g.fillText(c.no,360,220);
+rows(c).forEach(([k,v],i)=>{const y=310+i*58;g.font="28px sans-serif";g.textAlign="left";g.fillStyle="#5b6b85";g.fillText(k,50,y);g.textAlign="right";g.fillStyle="#10233f";g.font="bold 28px sans-serif";g.fillText(v,670,y,480)});
+g.textAlign="center";g.fillStyle="#5b6b85";g.font="24px sans-serif";g.fillText("Maydonga borganda shu chekni ko'rsating.",360,750);g.fillText("+998 91 321 12 31 · @maydon_bron",360,790);
+const a=document.createElement("a");a.href=cv.toDataURL("image/png");a.download=c.no+".png";a.click()}
+function mine(){
+show(`<h2>${ic("receipt")}Cheklarim</h2><div class="card list">${cheks.map((c,i)=>`<div class="item"><div><b>${esc(c.no)}</b><div class="mut">${F[c.f-1].n}, ${esc(c.date)}, ${hh(c.s)}–${hh(c.e)}</div></div><button data-c="${i}">Ochish</button></div>`).reverse().join("")}</div><button class="alt full" id="a">${ic("home")}Bosh sahifa</button>`);
+view.querySelectorAll("[data-c]").forEach(b=>b.onclick=()=>chek(cheks[+b.dataset.c]));$("a").onclick=list}
+list();
+</script>
+</body></html>
